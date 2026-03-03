@@ -1,0 +1,26 @@
+Recurrence: T(n) = 3T(n/3) + n
+
+Expansion Steps:
+
+1) T(n) = 3T(n/3) + n
+2) T(n) = 3[3T(n/9) + n/3] + n
+   = 9T(n/9) + n + n
+   = 9T(n/9) + 2n
+3) T(n) = 9[3T(n/27) + n/9] + 2n
+   = 27T(n/27) + n + 2n
+   = 27T(n/27) + 3n
+
+General Form After k Expansions:
+T(n) = 3^k T(n/3^k) + kn
+
+Stopping Condition:
+n / 3^k = 1
+n = 3^k
+k = log_3(n)
+
+Substitute k:
+T(n) = 3^log_3(n) T(1) + n log_3(n)
+T(n) = nT(1) + n log n
+
+Final Asymptotic Solution:
+T(n) = Θ(n log n)
