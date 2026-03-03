@@ -33,6 +33,6 @@ def iteration_method():
         for line in steps:
             f.write(line + "\n")
 
-    print("✅ Done! Created iteration_results.txt")
+    print("Done! Created iteration_results.txt")
 
 iteration_method()
