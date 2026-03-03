@@ -1,7 +1,3 @@
-# avl_tree_program.py  (for the 2nd diagram tree)
-# Build the exact AVL tree shown, then Insert 70, then Delete 55.
-# Save results to avl_results.txt
-
 class Node:
     def __init__(self, key):
         self.key = key
@@ -194,4 +190,4 @@ with open("avl_results.txt", "w") as f:
     f.write("\n\nAfter deleting 55:\n")
     f.write("\n".join(after_delete))
 
-print("✅ Done! Created avl_results.txt")
+print("Done! Created avl_results.txt")
